@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f0e8">
+    <meta name="description" content="Videos y páginas para seis grupos.">
+    <title>Fuera de cuadro — Cortometrajes</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html"><span class="brand-mark">F/C</span><span>FUERA DE CUADRO</span></a>
+        <div class="nav-scroll-wrap">
+            <button class="nav-arrow" type="button" aria-label="Desplazar navegación a la izquierda" data-scroll="-1">‹</button>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a href="#ruleta">Ruleta de videos</a>
+                <a href="grupo-1.html">1ro Computación</a>
+                <a href="grupo-2.html">1ro Ejecutivo</a>
+                <a href="grupo-3.html">3ro Computación</a>
+                <a href="grupo-4.html">3ro Ejecutivo</a>
+                <a href="grupo-5.html">5to Computación</a>
+                <a href="grupo-6.html">5to Ejecutivo</a>
+            </nav>
+            <button class="nav-arrow" type="button" aria-label="Desplazar navegación a la derecha" data-scroll="1">›</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">MUESTRA AUDIOVISUAL</p>
+            <h1>Cortometrajes<br><span>y grupos.</span></h1>
+            <a class="button button-light" href="#ruleta">Ver ruleta <span aria-hidden="true">↓</span></a>
+        </section>
+
+        <section class="showcase section-wrap" id="ruleta">
+            <div class="section-heading">
+                <h2>Ruleta de videos</h2>
+                <span>3 archivos disponibles</span>
+            </div>
+            <div class="featured-film">
+                <div class="player-frame">
+                    <video id="reproductor" controls playsinline preload="metadata" aria-label="Reproductor de videos"></video>
+                </div>
+                <div class="film-info">
+                    <p class="film-kicker"><span id="film-number">VIDEO 01</span><span id="film-team">INFORMACIÓN PENDIENTE</span></p>
+                    <h3 id="titulo" aria-live="polite">Cargando video…</h3>
+                    <p id="film-description" class="film-description">Video disponible.</p>
+                    <div class="film-actions">
+                        <div class="roulette">
+                            <div class="roulette-pointer" aria-hidden="true">▼</div>
+                            <div class="roulette-wheel" id="video-roulette" aria-label="Ruleta con tres videos">
+                                <span class="roulette-label roulette-label-one">Video 1</span>
+                                <span class="roulette-label roulette-label-two">Video 2</span>
+                                <span class="roulette-label roulette-label-three">Video 3</span>
+                            </div>
+                            <button class="button button-primary" id="random-film" type="button">Girar ruleta</button>
+                        </div>
+                        <button class="button button-secondary" id="resume-film" type="button" disabled>Reanudar</button>
+                        <div class="carousel-controls">
+                            <button class="icon-button" id="previous-film" type="button" aria-label="Video anterior">←</button>
+                            <span id="carousel-position" aria-live="polite">01 / 03</span>
+                            <button class="icon-button" id="next-film" type="button" aria-label="Siguiente video">→</button>
+                        </div>
+                    </div>
+                    <p class="resume-status" id="resume-status" aria-live="polite">Tu avance se guarda para después.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="voting-section section-wrap" aria-labelledby="vote-heading">
+            <div class="section-heading">
+                <h2 id="vote-heading">Vota por tu video favorito</h2>
+                <span>Puedes votar varias veces por el mismo video.</span>
+            </div>
+            <div class="vote-table-wrap">
+                <table class="vote-table">
+                    <thead>
+                        <tr><th>Lugar</th><th>Video</th><th>Votos</th><th>Votar</th></tr>
+                    </thead>
+                    <tbody id="vote-results"></tbody>
+                </table>
+            </div>
+            <div class="vote-actions">
+                <p class="vote-status" id="vote-status" aria-live="polite">Los votos se guardan en este dispositivo.</p>
+                <button class="button button-secondary" id="clear-votes" type="button">Eliminar votos</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html"><span class="brand-mark">F/C</span><span>FUERA DE CUADRO</span></a>
+        <span>Créditos: creador por agregar</span>
+    </footer>
+</body>
+</html>
